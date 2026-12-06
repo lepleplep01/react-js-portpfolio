@@ -260,7 +260,7 @@
   height: 42px;
   border-radius: var(--radius-xs);
   object-fit: cover;
-  object-position: top center;
+  object-position: center 18%;
   border: 1px solid var(--border);
 }
 

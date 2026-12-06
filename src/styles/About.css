@@ -21,9 +21,9 @@
 
 .portrait-img {
   width: 100%;
-  aspect-ratio: 4 / 4.4;
+  aspect-ratio: 4 / 4.6;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 15%;
   filter: contrast(1.02);
   transition: transform 0.65s var(--ease-out-expo);
 }

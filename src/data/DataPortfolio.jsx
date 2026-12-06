@@ -1,7 +1,7 @@
 import portfolio1 from '../assets/portfolio1.png';
 import portfolio2 from '../assets/portfolio2.png';
 import portfolio3 from '../assets/portfolio3.png';
-import profilePicture from '../assets/porfo.jpg';
+import profilePicture from '../assets/profile-ahmad.jpg';
 
 import luxcrimeHero from '../assets/project-luxcrime.png';
 import luxcrimeSub from '../assets/project-luxcrime-2.png';
@@ -204,25 +204,33 @@ export const SkillsList = [
   },
 ];
 
+export const PortfolioCategories = [
+  { id: 'all', label: 'All Projects' },
+  { id: 'shopify', label: 'Shopify Storefronts' },
+  { id: 'webapp', label: 'Web Applications' },
+];
+
 export const PortfolioList = [
   {
     id: 'luxcrime',
     number: '01',
+    filterGroup: 'shopify',
+    featuredSpan: 'wide',
     visualType: 'image',
     domainLabel: 'luxcrime.com',
     liveUrl: 'https://luxcrime.com',
-    title: 'Luxcrime — Official Beauty & Cosmetics Storefront',
-    subtitle: 'Boleh Dicoba Digital • Custom Shopify E-Commerce Storefront',
-    category: 'Shopify Development • Beauty Brand',
+    title: 'Luxcrime Cosmetics',
+    subtitle: 'Official Beauty & Cosmetics Shopify Storefront',
+    category: 'Shopify Storefront',
     year: '2026',
     Image: luxcrimeHero,
     gallery: [luxcrimeHero, luxcrimeSub],
     skill: 'Shopify, Liquid, Dawn Theme, HTML5, CSS3, JavaScript, Git',
-    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'JavaScript', 'HTML5 & CSS3', 'Git'],
+    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'JavaScript', 'CSS3'],
     summary:
-      'High-conversion Shopify e-commerce website for Luxcrime, one of Indonesia’s leading local beauty and cosmetics brands, featuring rich campaign banners, shade selectors, and fast mobile shopping flows.',
+      'Official Shopify e-commerce storefront for Luxcrime Cosmetics — featuring custom promotional sections, shade selectors, and fast mobile-first shopping journeys.',
     contribution:
-      'Developed and customized Shopify Dawn sections, snippets, and templates using Liquid, HTML, CSS, and JavaScript; implemented responsive campaign layouts and optimized product, collection, and cart interactions.',
+      'Developed and customized Shopify Dawn sections, snippets, and templates using Liquid, HTML, CSS, and JavaScript; implemented responsive campaign layouts and optimized product, collection, and cart flows.',
     highlights: [
       'Built custom schema-driven Shopify sections and promotional hero modules tailored for beauty product launches.',
       'Optimized mobile-first product discovery, variant/shade browsing, and interactive cart drawer flows.',
@@ -237,21 +245,23 @@ export const PortfolioList = [
   {
     id: 'hmns',
     number: '02',
+    filterGroup: 'shopify',
+    featuredSpan: 'normal',
     visualType: 'image',
     domainLabel: 'hmnsperfume.com',
     liveUrl: 'https://hmnsperfume.com',
-    title: 'HMNS Perfume — Fragrance E-Commerce Experience',
-    subtitle: 'Boleh Dicoba Digital • Editorial Shopify Storefront',
-    category: 'Shopify Development • Fragrance DTC',
+    title: 'HMNS Perfume',
+    subtitle: 'Editorial Fragrance Direct-to-Consumer Storefront',
+    category: 'Shopify Storefront',
     year: '2026',
     Image: hmnsHero,
     gallery: [hmnsHero, hmnsSub, hmnsProduct],
     skill: 'Shopify, Liquid, Custom Sections, HTML5, CSS3, JavaScript, Git',
-    technologies: ['Shopify', 'Liquid', 'Custom Sections', 'JavaScript', 'Responsive UI', 'Git'],
+    technologies: ['Shopify', 'Liquid', 'Custom Sections', 'JavaScript'],
     summary:
-      'Editorial direct-to-consumer (DTC) Shopify storefront for HMNS ("Made for Humans"), showcasing signature fragrance launches, storytelling sections, and seamless checkout experiences.',
+      'Editorial DTC Shopify storefront for HMNS ("Made for Humans"), showcasing signature fragrance launches, storytelling blocks, and seamless checkout flows.',
     contribution:
-      'Engineered custom Liquid sections and snippets, refined editorial product storytelling layouts across desktop and mobile, and integrated smooth collection-to-checkout e-commerce journeys.',
+      'Engineered custom Liquid sections and snippets, refined editorial product storytelling layouts across desktop and mobile, and integrated smooth collection-to-checkout journeys.',
     highlights: [
       'Translated luxury editorial layouts into responsive Shopify Liquid sections and modular templates.',
       'Enhanced product detail pages (PDP), fragrance collection filtering, and cart/checkout user experience.',
@@ -266,19 +276,21 @@ export const PortfolioList = [
   {
     id: 'bohopanna',
     number: '03',
+    filterGroup: 'shopify',
+    featuredSpan: 'normal',
     visualType: 'image',
     domainLabel: 'bohopanna.com',
     liveUrl: 'https://bohopanna.com',
-    title: 'Bohopanna — Kids & Baby Apparel Storefront',
-    subtitle: 'Boleh Dicoba Digital • High-Catalog Shopify Theme Engineering',
-    category: 'Shopify Development • Fashion & Kids Apparel',
+    title: 'Bohopanna',
+    subtitle: 'High-Catalog Baby & Kids Apparel Storefront',
+    category: 'Shopify Storefront',
     year: '2026',
     Image: bohopannaHero,
     gallery: [bohopannaHero, bohopannaSub, bohopannaCatalog],
     skill: 'Shopify, Liquid, Dawn Theme, HTML5, CSS3, JavaScript, Git',
-    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'HTML5 & CSS3', 'JavaScript', 'Git'],
+    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'JavaScript'],
     summary:
-      'Scalable Shopify storefront for Bohopanna, a popular Indonesian baby and kids apparel brand managing high-volume seasonal catalog drops, size variants, and rapid collection browsing.',
+      'Scalable Shopify storefront for Bohopanna managing high-volume seasonal apparel drops, multi-size/color variants, and intuitive collection browsing.',
     contribution:
       'Customized Shopify theme templates, collection grids, and modular sections to support large apparel catalogs, size/color variant selection, and responsive mobile shopping.',
     highlights: [
@@ -295,21 +307,23 @@ export const PortfolioList = [
   {
     id: 'gently',
     number: '04',
+    filterGroup: 'shopify',
+    featuredSpan: 'wide',
     visualType: 'image',
     domainLabel: 'gently.co.id',
     liveUrl: 'https://gently.co.id',
-    title: 'Gently — Baby & Mom Skincare Storefront',
-    subtitle: 'Boleh Dicoba Digital • Custom Shopify Theme & Brand Sections',
-    category: 'Shopify Development • Baby Care',
+    title: 'Gently Indonesia',
+    subtitle: 'Dermatologist-Tested Baby & Mom Care Storefront',
+    category: 'Shopify Storefront',
     year: '2026',
     Image: gentlyHero,
     gallery: [gentlyHero, gentlySub],
     skill: 'Shopify, Liquid, Dawn Theme, HTML5, CSS3, JavaScript, Git',
-    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'Responsive CSS', 'JavaScript', 'Git'],
+    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'Responsive CSS', 'JavaScript'],
     summary:
-      'Warm, trustworthy, and conversion-focused Shopify e-commerce website for Gently, highlighting dermatologist-tested baby skincare ingredients, product benefits, and effortless ordering.',
+      'Conversion-focused Shopify e-commerce storefront for Gently highlighting baby skincare benefits, adaptive banners, and streamlined ordering.',
     contribution:
-      'Built custom Shopify sections, responsive banner layouts (desktop & mobile adaptive), and product highlight snippets while ensuring smooth cart and checkout integration.',
+      'Built custom Shopify sections, responsive desktop/mobile banner layouts, and product highlight snippets while ensuring smooth cart and checkout integration.',
     highlights: [
       'Implemented adaptive desktop and mobile hero banners alongside ingredient/benefit storytelling blocks.',
       'Customized Dawn-based product, collection, and cart templates aligned with Gently’s brand identity.',
@@ -322,55 +336,33 @@ export const PortfolioList = [
     ],
   },
   {
-    id: 'react-srbac',
-    number: '05',
-    visualType: 'react-preview',
-    domainLabel: 'srbac-dashboard.app/analytics',
-    title: 'Enterprise Operations & SRBAC Dashboard',
-    subtitle: 'React.js Front-End Application — Role-Based CRUD & Analytics',
-    category: 'Front-End Engineering • React.js',
-    year: '2025',
-    Image: null,
-    gallery: [],
-    skill: 'React.js, JavaScript, REST API Integration, SRBAC, Charting UI, Git',
-    technologies: ['React.js', 'REST API', 'SRBAC Auth', 'CRUD Modules', 'Data Charts', 'Git'],
-    summary:
-      'A structured React.js front-end web application featuring Role-Based Access Control (SRBAC), master data CRUD management, transactional workflows, and API-driven analytical reporting.',
-    contribution:
-      'Built the front-end architecture in React.js, implemented role-gated navigation and permissions (SRBAC), connected REST APIs for master/transaction modules, and rendered interactive system charts.',
-    highlights: [
-      'Implemented Role-Based Access Control (SRBAC) to secure routes, views, and operational actions per user role.',
-      'Developed end-to-end CRUD master data modules and transactional input workflows.',
-      'Integrated RESTful APIs and presented system reports & graphical charts for operational insights.',
-    ],
-    previewMetrics: [
-      { label: 'Framework', value: 'React.js SPA' },
-      { label: 'Security', value: 'SRBAC Permissions' },
-      { label: 'Data Layer', value: 'REST API + Charts' },
-    ],
-    repoUrl: 'https://github.com/lepleplep01',
-  },
-  {
     id: 'bms-telemetry',
-    number: '06',
+    number: '05',
+    filterGroup: 'webapp',
+    featuredSpan: 'full',
     visualType: 'image',
-    domainLabel: 'bms-telemetry.app/dashboard',
-    title: 'Battery Management System (BMS) Reporting',
-    subtitle: 'Telkom University Final Project — Real-Time Battery Telemetry & Charts',
-    category: 'Fullstack Web App • IoT Telemetry',
+    domainLabel: 'Battery Management System',
+    title: 'BMS Real-Time Telemetry & Reporting',
+    subtitle: 'Laravel Web Application — Live Battery Voltage, Current & SoC Monitoring',
+    category: 'Web Application',
     year: '2024',
     Image: portfolio2,
     gallery: [portfolio2, portfolio3, portfolio1],
     skill: 'Laravel, PHP, JavaScript, Bootstrap, HTML5, CSS3, MySQL',
-    technologies: ['Laravel', 'PHP', 'JavaScript', 'Bootstrap', 'MySQL', 'Charting UI'],
+    technologies: ['Laravel', 'PHP', 'JavaScript', 'Bootstrap', 'MySQL'],
     summary:
-      'A web-based Battery Management System (BMS) monitoring platform engineered to track real-time battery pack Voltage, Current, State of Charge (SoC %), and historical sensor curves.',
+      'Fullstack web monitoring system built to track real-time battery pack Voltage, Current, State of Charge (SoC %), and multi-channel sensor graphs.',
     contribution:
-      'Designed and built the complete Laravel MVC web application, including real-time telemetry KPI cards, multi-channel sensor area charts, and operator profile management.',
+      'Designed and built the complete Laravel MVC web application, including real-time telemetry KPI cards, synchronized time-series charts, and operator profile management.',
     highlights: [
       'Live telemetry dashboard displaying real-time Voltage (4V), Current (22,273mA), and State of Charge (90%).',
       'Synchronized time-series graphical reporting for Sensor Voltage, Current fluctuations, and SoC stability.',
       'Operator identity & profile management portal with Overview, Edit Profile, and Settings tabs.',
+    ],
+    previewMetrics: [
+      { label: 'Project Type', value: 'Telkom University Final Project' },
+      { label: 'Stack', value: 'Laravel + MySQL + JS' },
+      { label: 'Module', value: 'IoT Telemetry Dashboard' },
     ],
     repoUrl: 'https://github.com/lepleplep01',
   },
