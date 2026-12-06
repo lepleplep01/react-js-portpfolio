@@ -23,10 +23,10 @@ function Portfolio() {
               <span>03 / Selected Work</span>
             </div>
             <div className="section-title-group">
-              <h2 className="section-title">Websites &amp; storefronts I&apos;ve built.</h2>
+              <h2 className="section-title">Selected storefronts, web &amp; field projects.</h2>
               <p className="section-subtitle">
-                Real production Shopify storefronts developed at Boleh Dicoba Digital alongside
-                fullstack web engineering projects.
+                Production Shopify storefronts at Boleh Dicoba Digital, mining safety telemetry
+                deployments (DMS/ADAS &amp; GPS) at PT Sapta Indra Sejati, and web engineering works.
               </p>
             </div>
           </div>

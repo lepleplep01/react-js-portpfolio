@@ -1,6 +1,3 @@
-import portfolio1 from '../assets/portfolio1.png';
-import portfolio2 from '../assets/portfolio2.png';
-import portfolio3 from '../assets/portfolio3.png';
 import profilePicture from '../assets/profile-ahmad.jpg';
 
 import luxcrimeHero from '../assets/project-luxcrime.png';
@@ -13,6 +10,8 @@ import gentlySub from '../assets/project-gently-2.jpg';
 import hmnsHero from '../assets/project-hmns-banner.png';
 import hmnsSub from '../assets/project-hmns-banner2.png';
 import hmnsProduct from '../assets/project-hmns.png';
+import miningHeavy from '../assets/project-mining-heavy.jpg';
+import miningTruck from '../assets/project-transtrack-1.jpg';
 
 export const ProfileInfo = {
   name: 'Ahmad Fahlepi',
@@ -207,13 +206,44 @@ export const SkillsList = [
 export const PortfolioCategories = [
   { id: 'all', label: 'All Projects' },
   { id: 'shopify', label: 'Shopify Storefronts' },
-  { id: 'webapp', label: 'Web Applications' },
+  { id: 'mining-iot', label: 'Mining Safety & Telemetry' },
 ];
 
 export const PortfolioList = [
   {
-    id: 'luxcrime',
+    id: 'mining-safety-sis',
     number: '01',
+    filterGroup: 'mining-iot',
+    featuredSpan: 'full',
+    visualType: 'image',
+    domainLabel: 'PT Sapta Indra Sejati (SIS)',
+    title: 'Mining Safety Camera (DMS/ADAS) & Fleet GPS',
+    subtitle: 'TransTRACK Field Project — Hauling & Mining Units at PT Sapta Indra Sejati',
+    category: 'Mining Safety & GPS Telemetry',
+    year: '2024 — 2026',
+    Image: miningHeavy,
+    gallery: [miningHeavy, miningTruck],
+    skill: 'DMS Camera, ADAS Camera, Indoor & Outdoor MDVR, GPS Tracking, Hauling & Mining Units',
+    technologies: ['DMS & ADAS AI Camera', 'Indoor & Outdoor MDVR', 'GPS Telemetry', 'Hauling & Mining'],
+    summary:
+      'On-site mining safety deployment supporting PT Sapta Indra Sejati (SIS) — installing and commissioning AI DMS, ADAS, indoor cabin, and outdoor rugged cameras alongside GPS tracking across heavy hauling and mining units.',
+    contribution:
+      'Served on-site as GPS & Safety Camera Technician installing Howen MDVR hardware, calibrating DMS fatigue/distraction sensors and ADAS collision alerts, routing industrial vehicle power/wiring, and validating live telemetry data.',
+    highlights: [
+      'Installed and calibrated DMS (Driver Monitoring System) & ADAS cameras on heavy hauling and mining fleet units at PT Sapta Indra Sejati (SIS).',
+      'Deployed indoor cabin monitoring and outdoor rugged cameras (Howen MDVR) for real-time fatigue, micro-sleep, and blind-spot safety.',
+      'Configured fleet GPS tracking features: real-time tracking, geofencing, speed alerts, ignition detection, and history playback.',
+      'Performed full field testing, commissioning, troubleshooting, and telemetry data validation with the IT monitoring team.',
+    ],
+    previewMetrics: [
+      { label: 'Site Client', value: 'PT Sapta Indra Sejati (SIS)' },
+      { label: 'Company', value: 'TransTRACK Indonesia' },
+      { label: 'Fleet Scope', value: 'Hauling & Mining Units' },
+    ],
+  },
+  {
+    id: 'luxcrime',
+    number: '02',
     filterGroup: 'shopify',
     featuredSpan: 'wide',
     visualType: 'image',
@@ -244,7 +274,7 @@ export const PortfolioList = [
   },
   {
     id: 'hmns',
-    number: '02',
+    number: '03',
     filterGroup: 'shopify',
     featuredSpan: 'normal',
     visualType: 'image',
@@ -275,7 +305,7 @@ export const PortfolioList = [
   },
   {
     id: 'bohopanna',
-    number: '03',
+    number: '04',
     filterGroup: 'shopify',
     featuredSpan: 'normal',
     visualType: 'image',
@@ -306,7 +336,7 @@ export const PortfolioList = [
   },
   {
     id: 'gently',
-    number: '04',
+    number: '05',
     filterGroup: 'shopify',
     featuredSpan: 'wide',
     visualType: 'image',
@@ -334,37 +364,6 @@ export const PortfolioList = [
       { label: 'Platform', value: 'Shopify OS 2.0' },
       { label: 'Agency', value: 'Boleh Dicoba Digital' },
     ],
-  },
-  {
-    id: 'bms-telemetry',
-    number: '05',
-    filterGroup: 'webapp',
-    featuredSpan: 'full',
-    visualType: 'image',
-    domainLabel: 'Battery Management System',
-    title: 'BMS Real-Time Telemetry & Reporting',
-    subtitle: 'Laravel Web Application — Live Battery Voltage, Current & SoC Monitoring',
-    category: 'Web Application',
-    year: '2024',
-    Image: portfolio2,
-    gallery: [portfolio2, portfolio3, portfolio1],
-    skill: 'Laravel, PHP, JavaScript, Bootstrap, HTML5, CSS3, MySQL',
-    technologies: ['Laravel', 'PHP', 'JavaScript', 'Bootstrap', 'MySQL'],
-    summary:
-      'Fullstack web monitoring system built to track real-time battery pack Voltage, Current, State of Charge (SoC %), and multi-channel sensor graphs.',
-    contribution:
-      'Designed and built the complete Laravel MVC web application, including real-time telemetry KPI cards, synchronized time-series charts, and operator profile management.',
-    highlights: [
-      'Live telemetry dashboard displaying real-time Voltage (4V), Current (22,273mA), and State of Charge (90%).',
-      'Synchronized time-series graphical reporting for Sensor Voltage, Current fluctuations, and SoC stability.',
-      'Operator identity & profile management portal with Overview, Edit Profile, and Settings tabs.',
-    ],
-    previewMetrics: [
-      { label: 'Project Type', value: 'Telkom University Final Project' },
-      { label: 'Stack', value: 'Laravel + MySQL + JS' },
-      { label: 'Module', value: 'IoT Telemetry Dashboard' },
-    ],
-    repoUrl: 'https://github.com/lepleplep01',
   },
 ];
 
@@ -419,22 +418,6 @@ export const ExperienceList = [
       'Commissioning & Troubleshooting',
       'Fleet Telemetry',
     ],
-  },
-  {
-    id: 'exp-bms',
-    period: '2023 — 2024',
-    role: 'Laravel Web Developer',
-    company: 'Final Course Project — Telkom University',
-    type: 'Academic Engineering Project',
-    location: 'Bandung, Jawa Barat, Indonesia',
-    description:
-      'Engineered a web-based Battery Management System (BMS) Reporting platform to monitor, log, and visualize real-time battery health parameters through an interactive web dashboard.',
-    responsibilities: [
-      'Built responsive dashboard views monitoring battery Voltage, Current, and State of Charge (SoC).',
-      'Implemented multi-channel sensor trend charts and operator profile management modules.',
-      'Structured relational MySQL tables and MVC routing using PHP, Laravel, and Bootstrap.',
-    ],
-    technologies: ['Laravel', 'PHP', 'JavaScript', 'Bootstrap', 'MySQL'],
   },
   {
     id: 'exp-quadra',
