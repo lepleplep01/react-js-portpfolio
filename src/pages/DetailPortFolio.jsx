@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { HiArrowLeft, HiArrowUpRight } from 'react-icons/hi2';
+import { HiArrowLeft, HiArrowUpRight, HiOutlineGlobeAlt } from 'react-icons/hi2';
 import { FaGithub } from 'react-icons/fa6';
 import { PortfolioList } from '../data/DataPortfolio';
 import ProjectVisualPreview from '../components/ProjectVisualPreview';
@@ -117,21 +117,37 @@ function DetailPortFolio() {
                 </div>
               )}
 
-              <div className="sidebar-block">
-                <span className="mono-label">Source &amp; Profile</span>
-                {data.repoUrl && (
-                  <a
-                    href={data.repoUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn btn-primary detail-repo-btn"
-                  >
-                    <FaGithub size={16} />
-                    <span>Explore on GitHub</span>
-                    <HiArrowUpRight className="btn-icon" size={15} />
-                  </a>
-                )}
-              </div>
+              {(data.liveUrl || data.repoUrl) && (
+                <div className="sidebar-block">
+                  <span className="mono-label">Project Links</span>
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+                    {data.liveUrl && (
+                      <a
+                        href={data.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn btn-primary detail-repo-btn"
+                      >
+                        <HiOutlineGlobeAlt size={17} />
+                        <span>Visit Live Website</span>
+                        <HiArrowUpRight className="btn-icon" size={15} />
+                      </a>
+                    )}
+                    {data.repoUrl && (
+                      <a
+                        href={data.repoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn btn-outline detail-repo-btn"
+                      >
+                        <FaGithub size={16} />
+                        <span>Explore on GitHub</span>
+                        <HiArrowUpRight className="btn-icon" size={15} />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              )}
             </aside>
 
             <div className="detail-body">

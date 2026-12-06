@@ -3,6 +3,17 @@ import portfolio2 from '../assets/portfolio2.png';
 import portfolio3 from '../assets/portfolio3.png';
 import profilePicture from '../assets/porfo.jpg';
 
+import luxcrimeHero from '../assets/project-luxcrime.png';
+import luxcrimeSub from '../assets/project-luxcrime-2.png';
+import bohopannaHero from '../assets/project-bohopanna-banner.png';
+import bohopannaSub from '../assets/project-bohopanna-banner2.png';
+import bohopannaCatalog from '../assets/project-bohopanna.png';
+import gentlyHero from '../assets/project-gently.jpg';
+import gentlySub from '../assets/project-gently-2.jpg';
+import hmnsHero from '../assets/project-hmns-banner.png';
+import hmnsSub from '../assets/project-hmns-banner2.png';
+import hmnsProduct from '../assets/project-hmns.png';
+
 export const ProfileInfo = {
   name: 'Ahmad Fahlepi',
   shortName: 'Fahlepi',
@@ -10,9 +21,9 @@ export const ProfileInfo = {
   roles: 'Web Developer',
   roleDetail: 'Web Developer (Shopify & Front-End)',
   headline: 'Building Digital Experiences Through Code & Creativity.',
-  availability: 'Web Developer @ PT Boleh Dicoba Digital • Open for Projects',
+  availability: 'Web Developer @ Boleh Dicoba Digital • Open for Projects',
   shortAvailability: 'Available for Collaboration',
-  location: 'Bandung, Indonesia',
+  location: 'Bandung, Jawa Barat, Indonesia',
   address: 'Jalan Ahmad Yani, Bandung, Jawa Barat, Indonesia',
   education: 'S1 Information Systems (Ongoing) & D3 Computer Technology',
   email: 'ahmadpahlevi16@gmail.com',
@@ -26,27 +37,27 @@ export const ProfileInfo = {
     facebook: 'https://www.facebook.com/ahmadpahlevi22/?locale=id_ID',
   },
   heroSummary:
-    'Web Developer experienced in building custom Shopify storefronts using Liquid, Dawn Theme, HTML, CSS, and JavaScript — alongside React.js front-end applications with REST API integration. Currently crafting e-commerce experiences at PT Boleh Dicoba Digital.',
+    'Web Developer at Boleh Dicoba Digital (Bandung) building high-traffic Shopify e-commerce storefronts — including Luxcrime, Bohopanna, Gently, and HMNS — alongside responsive Front-End web applications in HTML, CSS, JavaScript, and React.js.',
   aboutParagraphs: [
-    'I am Ahmad Fahlepi, a Web Developer currently working at PT Boleh Dicoba Digital (BDD), specializing in custom Shopify theme development, Dawn architecture, and responsive front-end engineering.',
-    'My professional journey combines digital product development with strong field engineering discipline. Previously serving as a Technician / IT Support at PT Transtrack Indonesia supporting mining safety telemetry systems (PT Sapta Indra Sejati — Jobsite Admo), and holding a D3 in Computer Technology from Telkom University while pursuing my Bachelor’s in Information Systems at Universitas Terbuka.',
-    'Whether building bespoke Shopify sections, integrating e-commerce cart & checkout flows, or engineering role-based React.js dashboards, I focus on clean code, responsive precision, and reliable user experiences.',
+    'I am Ahmad Fahlepi, a Web Developer based in Bandung, Jawa Barat, currently working full-time on-site at Boleh Dicoba Digital (BDD). My primary focus is front-end and Shopify e-commerce development — building and customizing storefronts for leading Indonesian brands including Luxcrime, Bohopanna, Gently, and HMNS.',
+    'Before transitioning full-time into agency web engineering, I worked for 1 year and 7 months at TransTRACK as a GPS & Fleet Safety Technician, including on-site mining assignments supporting PT Sapta Indra Sejati (SIS) where I installed and commissioned DMS, ADAS, indoor, and outdoor safety cameras across heavy hauling and mining units.',
+    'Holding an Associate Degree (D3) in Computer Technology from Telkom University and currently pursuing a Bachelor’s Degree in Information Systems at Universitas Terbuka, I bring strong analytical troubleshooting, clean front-end craftsmanship, and real-world engineering reliability to every project.',
   ],
   highlights: [
     {
       label: 'Current Role',
-      value: 'PT Boleh Dicoba Digital',
-      sub: 'Web Developer (May 2026 – Present)',
+      value: 'Boleh Dicoba Digital',
+      sub: 'Web Developer • Full-Time (Bandung)',
     },
     {
-      label: 'Specialization',
-      value: 'Shopify & Front-End',
-      sub: 'Liquid, Dawn Theme & React.js',
+      label: 'Featured Brands',
+      value: 'Luxcrime, HMNS, Gently',
+      sub: '& Bohopanna Shopify Storefronts',
     },
     {
-      label: 'Education',
-      value: 'Telkom Univ. & UT',
-      sub: 'D3 Computer Tech • S1 Info Systems',
+      label: 'Previous Field Exp.',
+      value: 'TransTRACK (1 yr 7 mos)',
+      sub: 'GPS, DMS & ADAS Mining Safety',
     },
   ],
 };
@@ -83,7 +94,7 @@ export const SkillCategories = [
   },
   {
     id: 'tools-it',
-    label: 'Tools, IT & Systems',
+    label: 'GPS, DMS/ADAS & IT',
   },
 ];
 
@@ -93,14 +104,14 @@ export const SkillsList = [
     name: 'Shopify Theme Development',
     category: 'shopify',
     tag: 'Shopify',
-    description: 'End-to-end custom theme development and storefront optimization for e-commerce brands.',
+    description: 'End-to-end custom theme development and storefront optimization for major DTC brands.',
     iconKey: 'shopify',
   },
   {
     name: 'Shopify Liquid',
     category: 'shopify',
     tag: 'Templating',
-    description: 'Dynamic Liquid logic, loops, product/collection rendering, and custom data objects.',
+    description: 'Dynamic Liquid logic, loops, product/collection rendering, and custom schema blocks.',
     iconKey: 'liquid',
   },
   {
@@ -121,7 +132,7 @@ export const SkillsList = [
     name: 'E-Commerce Storefront Flows',
     category: 'shopify',
     tag: 'Conversion',
-    description: 'Integrating product pages, collections, dynamic cart drawers, and checkout flows.',
+    description: 'Integrating product pages, shade/variant pickers, collections, cart, and checkout flows.',
     iconKey: 'os2',
   },
 
@@ -130,7 +141,7 @@ export const SkillsList = [
     name: 'HTML5 & CSS3',
     category: 'frontend',
     tag: 'Core Web',
-    description: 'Semantic markup, modern CSS Grid/Flexbox, and cross-browser styling.',
+    description: 'Semantic markup, modern CSS Grid/Flexbox, and cross-browser responsive layouts.',
     iconKey: 'html',
   },
   {
@@ -162,12 +173,12 @@ export const SkillsList = [
     iconKey: 'laravel',
   },
 
-  // Tools, IT Support & Hardware
+  // Tools, GPS & Mining Safety Camera Systems
   {
     name: 'Git & Collaborative Workflow',
     category: 'tools-it',
     tag: 'Version Control',
-    description: 'Source code management, feature branching, code reviews, and team collaboration.',
+    description: 'Source code management, feature branching, code reviews, and agency team collaboration.',
     iconKey: 'github',
   },
   {
@@ -178,55 +189,143 @@ export const SkillsList = [
     iconKey: 'api',
   },
   {
-    name: 'IT Support & Networking',
+    name: 'DMS & ADAS Mining Safety Cameras',
     category: 'tools-it',
-    tag: 'Infrastructure',
-    description: 'Hardware/software troubleshooting, basic networking, and live system monitoring.',
-    iconKey: 'network',
+    tag: 'Mining Safety',
+    description: 'Indoor/outdoor AI safety camera (DMS, ADAS, MDVR) setup on hauling & mining units.',
+    iconKey: 'hardware',
   },
   {
-    name: 'Fleet Telemetry & AI Camera (MDVR)',
+    name: 'GPS Tracking & Fleet Telemetry',
     category: 'tools-it',
-    tag: 'IoT / Hardware',
-    description: 'AI Camera Howen (MDVR), GPS real-time tracking, geofencing, and sensor commissioning.',
-    iconKey: 'hardware',
+    tag: 'GPS Devices',
+    description: 'Real-time tracking, geofencing, speed alerts, ignition detection, wiring & commissioning.',
+    iconKey: 'network',
   },
 ];
 
 export const PortfolioList = [
   {
-    id: '1',
+    id: 'luxcrime',
     number: '01',
-    visualType: 'shopify-preview',
-    title: 'Custom Shopify Storefronts & Dawn Theme Modules',
-    subtitle: 'PT Boleh Dicoba Digital — E-Commerce Storefront Engineering',
-    category: 'Shopify Development • E-Commerce',
+    visualType: 'image',
+    domainLabel: 'luxcrime.com',
+    liveUrl: 'https://luxcrime.com',
+    title: 'Luxcrime — Official Beauty & Cosmetics Storefront',
+    subtitle: 'Boleh Dicoba Digital • Custom Shopify E-Commerce Storefront',
+    category: 'Shopify Development • Beauty Brand',
     year: '2026',
-    Image: null,
-    gallery: [],
+    Image: luxcrimeHero,
+    gallery: [luxcrimeHero, luxcrimeSub],
+    skill: 'Shopify, Liquid, Dawn Theme, HTML5, CSS3, JavaScript, Git',
+    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'JavaScript', 'HTML5 & CSS3', 'Git'],
+    summary:
+      'High-conversion Shopify e-commerce website for Luxcrime, one of Indonesia’s leading local beauty and cosmetics brands, featuring rich campaign banners, shade selectors, and fast mobile shopping flows.',
+    contribution:
+      'Developed and customized Shopify Dawn sections, snippets, and templates using Liquid, HTML, CSS, and JavaScript; implemented responsive campaign layouts and optimized product, collection, and cart interactions.',
+    highlights: [
+      'Built custom schema-driven Shopify sections and promotional hero modules tailored for beauty product launches.',
+      'Optimized mobile-first product discovery, variant/shade browsing, and interactive cart drawer flows.',
+      'Maintained clean source control with Git branching and performed ongoing UI debugging & storefront optimization.',
+    ],
+    previewMetrics: [
+      { label: 'Client Brand', value: 'Luxcrime Cosmetics' },
+      { label: 'Platform', value: 'Shopify OS 2.0 (Dawn)' },
+      { label: 'Agency', value: 'Boleh Dicoba Digital' },
+    ],
+  },
+  {
+    id: 'hmns',
+    number: '02',
+    visualType: 'image',
+    domainLabel: 'hmnsperfume.com',
+    liveUrl: 'https://hmnsperfume.com',
+    title: 'HMNS Perfume — Fragrance E-Commerce Experience',
+    subtitle: 'Boleh Dicoba Digital • Editorial Shopify Storefront',
+    category: 'Shopify Development • Fragrance DTC',
+    year: '2026',
+    Image: hmnsHero,
+    gallery: [hmnsHero, hmnsSub, hmnsProduct],
+    skill: 'Shopify, Liquid, Custom Sections, HTML5, CSS3, JavaScript, Git',
+    technologies: ['Shopify', 'Liquid', 'Custom Sections', 'JavaScript', 'Responsive UI', 'Git'],
+    summary:
+      'Editorial direct-to-consumer (DTC) Shopify storefront for HMNS ("Made for Humans"), showcasing signature fragrance launches, storytelling sections, and seamless checkout experiences.',
+    contribution:
+      'Engineered custom Liquid sections and snippets, refined editorial product storytelling layouts across desktop and mobile, and integrated smooth collection-to-checkout e-commerce journeys.',
+    highlights: [
+      'Translated luxury editorial layouts into responsive Shopify Liquid sections and modular templates.',
+      'Enhanced product detail pages (PDP), fragrance collection filtering, and cart/checkout user experience.',
+      'Conducted cross-device QA, theme debugging, and storefront performance tuning with the BDD team.',
+    ],
+    previewMetrics: [
+      { label: 'Client Brand', value: 'HMNS Perfume' },
+      { label: 'Platform', value: 'Shopify Storefront' },
+      { label: 'Agency', value: 'Boleh Dicoba Digital' },
+    ],
+  },
+  {
+    id: 'bohopanna',
+    number: '03',
+    visualType: 'image',
+    domainLabel: 'bohopanna.com',
+    liveUrl: 'https://bohopanna.com',
+    title: 'Bohopanna — Kids & Baby Apparel Storefront',
+    subtitle: 'Boleh Dicoba Digital • High-Catalog Shopify Theme Engineering',
+    category: 'Shopify Development • Fashion & Kids Apparel',
+    year: '2026',
+    Image: bohopannaHero,
+    gallery: [bohopannaHero, bohopannaSub, bohopannaCatalog],
     skill: 'Shopify, Liquid, Dawn Theme, HTML5, CSS3, JavaScript, Git',
     technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'HTML5 & CSS3', 'JavaScript', 'Git'],
     summary:
-      'Custom e-commerce theme engineering and bespoke storefront sections built on Shopify Online Store 2.0 (Dawn) to align merchant brand aesthetics with smooth shopping conversion flows.',
+      'Scalable Shopify storefront for Bohopanna, a popular Indonesian baby and kids apparel brand managing high-volume seasonal catalog drops, size variants, and rapid collection browsing.',
     contribution:
-      'Developed modular sections, snippets, and templates using Liquid, HTML, CSS, and JavaScript; integrated product, collection, cart, and checkout features; and optimized multi-device responsiveness with Git team workflows.',
+      'Customized Shopify theme templates, collection grids, and modular sections to support large apparel catalogs, size/color variant selection, and responsive mobile shopping.',
     highlights: [
-      'Engineered reusable Dawn-based custom sections, snippets, and JSON templates tailored to client designs and business rules.',
-      'Integrated core Shopify e-commerce journeys across Product Detail Pages (PDP), Collections, Cart, and Checkout.',
-      'Implemented responsive layouts across desktop, tablet, and mobile while conducting continuous theme debugging and optimization.',
-      'Collaborated in multi-developer Git workflows using structured branching and iterative client feedback cycles.',
+      'Structured clean collection and catalog templates capable of handling frequent seasonal apparel drops.',
+      'Integrated intuitive variant selection (sizes & colorways) connected smoothly to cart and checkout.',
+      'Delivered responsive layouts across desktop, tablet, and smartphone devices.',
     ],
     previewMetrics: [
-      { label: 'Architecture', value: 'Dawn OS 2.0' },
-      { label: 'Templating', value: 'Shopify Liquid' },
-      { label: 'Core Flows', value: 'PDP • Cart • Checkout' },
+      { label: 'Client Brand', value: 'Bohopanna' },
+      { label: 'Platform', value: 'Shopify OS 2.0' },
+      { label: 'Agency', value: 'Boleh Dicoba Digital' },
     ],
-    repoUrl: 'https://github.com/lepleplep01',
   },
   {
-    id: '2',
-    number: '02',
+    id: 'gently',
+    number: '04',
+    visualType: 'image',
+    domainLabel: 'gently.co.id',
+    liveUrl: 'https://gently.co.id',
+    title: 'Gently — Baby & Mom Skincare Storefront',
+    subtitle: 'Boleh Dicoba Digital • Custom Shopify Theme & Brand Sections',
+    category: 'Shopify Development • Baby Care',
+    year: '2026',
+    Image: gentlyHero,
+    gallery: [gentlyHero, gentlySub],
+    skill: 'Shopify, Liquid, Dawn Theme, HTML5, CSS3, JavaScript, Git',
+    technologies: ['Shopify', 'Liquid', 'Dawn Theme', 'Responsive CSS', 'JavaScript', 'Git'],
+    summary:
+      'Warm, trustworthy, and conversion-focused Shopify e-commerce website for Gently, highlighting dermatologist-tested baby skincare ingredients, product benefits, and effortless ordering.',
+    contribution:
+      'Built custom Shopify sections, responsive banner layouts (desktop & mobile adaptive), and product highlight snippets while ensuring smooth cart and checkout integration.',
+    highlights: [
+      'Implemented adaptive desktop and mobile hero banners alongside ingredient/benefit storytelling blocks.',
+      'Customized Dawn-based product, collection, and cart templates aligned with Gently’s brand identity.',
+      'Collaborated via Git workflow for iterative client updates, debugging, and storefront polish.',
+    ],
+    previewMetrics: [
+      { label: 'Client Brand', value: 'Gently Indonesia' },
+      { label: 'Platform', value: 'Shopify OS 2.0' },
+      { label: 'Agency', value: 'Boleh Dicoba Digital' },
+    ],
+  },
+  {
+    id: 'react-srbac',
+    number: '05',
     visualType: 'react-preview',
+    domainLabel: 'srbac-dashboard.app/analytics',
     title: 'Enterprise Operations & SRBAC Dashboard',
     subtitle: 'React.js Front-End Application — Role-Based CRUD & Analytics',
     category: 'Front-End Engineering • React.js',
@@ -241,9 +340,8 @@ export const PortfolioList = [
       'Built the front-end architecture in React.js, implemented role-gated navigation and permissions (SRBAC), connected REST APIs for master/transaction modules, and rendered interactive system charts.',
     highlights: [
       'Implemented Role-Based Access Control (SRBAC) to secure routes, views, and operational actions per user role.',
-      'Developed end-to-end CRUD master data modules and transactional input workflows with clean form validation.',
-      'Integrated RESTful APIs and transformed raw backend payloads into structured dashboard KPIs.',
-      'Presented system reports and visual data charts for clear operational decision-making.',
+      'Developed end-to-end CRUD master data modules and transactional input workflows.',
+      'Integrated RESTful APIs and presented system reports & graphical charts for operational insights.',
     ],
     previewMetrics: [
       { label: 'Framework', value: 'React.js SPA' },
@@ -253,19 +351,20 @@ export const PortfolioList = [
     repoUrl: 'https://github.com/lepleplep01',
   },
   {
-    id: '3',
-    number: '03',
+    id: 'bms-telemetry',
+    number: '06',
     visualType: 'image',
+    domainLabel: 'bms-telemetry.app/dashboard',
     title: 'Battery Management System (BMS) Reporting',
-    subtitle: 'Real-Time IoT Battery Telemetry, Sensor Charts & Operator Portal',
-    category: 'Fullstack Web App • Telemetry Dashboard',
+    subtitle: 'Telkom University Final Project — Real-Time Battery Telemetry & Charts',
+    category: 'Fullstack Web App • IoT Telemetry',
     year: '2024',
     Image: portfolio2,
     gallery: [portfolio2, portfolio3, portfolio1],
     skill: 'Laravel, PHP, JavaScript, Bootstrap, HTML5, CSS3, MySQL',
     technologies: ['Laravel', 'PHP', 'JavaScript', 'Bootstrap', 'MySQL', 'Charting UI'],
     summary:
-      'A web-based Battery Management System (BMS) monitoring platform engineered at Telkom University to track real-time battery pack Voltage, Current, State of Charge (SoC %), and historical sensor curves.',
+      'A web-based Battery Management System (BMS) monitoring platform engineered to track real-time battery pack Voltage, Current, State of Charge (SoC %), and historical sensor curves.',
     contribution:
       'Designed and built the complete Laravel MVC web application, including real-time telemetry KPI cards, multi-channel sensor area charts, and operator profile management.',
     highlights: [
@@ -282,52 +381,51 @@ export const ExperienceList = [
     id: 'exp-bdd',
     period: 'May 2026 — Present',
     role: 'Web Developer',
-    company: 'PT Boleh Dicoba Digital',
-    type: 'Current Position • E-Commerce & Web',
-    location: 'Indonesia',
+    company: 'Boleh Dicoba Digital (PT Boleh Dicoba Digital)',
+    type: 'Full-Time • On-Site',
+    location: 'Bandung, Jawa Barat, Indonesia',
     description:
-      'Developing and customizing high-converting Shopify e-commerce storefronts using Liquid, Dawn Theme architecture, HTML, CSS, and JavaScript in a collaborative agency engineering team.',
+      'Front-end & Shopify Web Developer building, customizing, and optimizing high-traffic e-commerce storefronts for prominent Indonesian DTC brands including Luxcrime, Bohopanna, Gently, and HMNS.',
     responsibilities: [
-      'Develop and customize bespoke Shopify themes using Liquid, HTML, CSS, and JavaScript.',
-      'Build modular sections, snippets, and templates based on Dawn Theme tailored to store design and business requirements.',
-      'Implement responsive, user-friendly interfaces across desktop, tablet, and mobile viewports.',
-      'Integrate end-to-end e-commerce features across Shopify storefronts (products, collections, cart, and checkout).',
-      'Manage source code with Git, including structured branching strategies and team collaboration.',
-      'Perform theme debugging and performance/UX optimization based on internal QA and client feedback.',
+      'Deliver front-end and custom Shopify theme development for major brand storefronts including Luxcrime, Bohopanna, Gently, and HMNS.',
+      'Develop and customize modular Dawn-based sections, snippets, and JSON templates using Liquid, HTML, CSS, JavaScript, and React.',
+      'Implement responsive, pixel-accurate storefront interfaces across desktop, tablet, and mobile devices.',
+      'Integrate core e-commerce features across product pages, collections, cart drawers, and checkout flows.',
+      'Manage source code via Git branching workflows, collaborate with cross-functional teams, and perform continuous theme debugging & optimization.',
     ],
     technologies: [
       'Shopify',
       'Liquid',
       'Dawn Theme',
-      'Custom Sections & Snippets',
-      'JavaScript',
       'HTML5 & CSS3',
+      'JavaScript',
+      'React',
       'Git',
     ],
   },
   {
     id: 'exp-transtrack',
-    period: 'Nov 2024 — Feb 2026',
-    role: 'Technician / IT Support',
-    company: 'PT Transtrack Indonesia',
-    type: 'Full-Time • Fleet Telemetry & Mining Safety IT',
-    location: 'Indonesia (Incl. PT Sapta Indra Sejati — Jobsite Admo)',
+    period: 'Nov 2024 — May 2026',
+    role: 'Technician (GPS & Mining Safety Camera Specialist)',
+    company: 'TransTRACK (PT Transtrack Indonesia)',
+    type: 'Full-Time • 1 yr 7 mos • On-Site & Mining Jobsite',
+    location: 'Bandung, Jawa Barat & Site Assignment at PT Sapta Indra Sejati (SIS)',
     description:
-      'Delivered end-to-end installation, configuration, commissioning, and IT data validation for AI-powered fleet safety cameras (MDVR) and real-time GPS monitoring systems across industrial and mining operations.',
+      'Worked as a GPS Tracking & Fleet Safety Technician handling end-to-end vehicle telemetry installations, including dedicated on-site mining assignments supporting PT Sapta Indra Sejati (SIS) as a Safety Camera Technician for heavy hauling and mining units.',
     responsibilities: [
-      'Installed and configured Howen AI Cameras (MDVR) on heavy mining units for fatigue and distraction monitoring.',
-      'Executed full hardware installation of MDVR, GPS trackers, vehicle wiring, power systems, and onboard storage.',
-      'Configured GPS telemetry features: real-time tracking, geofencing, speed alerts, ignition detection, and history playback.',
-      'Performed testing, commissioning, and hardware/software troubleshooting for camera and GPS monitoring systems (vehicle & indoor).',
-      'Supported mining safety operations at PT Sapta Indra Sejati — Jobsite Admo and assisted the IT team in device data validation and user support.',
+      'Assigned on-site to mining operations supporting PT Sapta Indra Sejati (SIS) as Safety Camera Technician across heavy hauling and mining fleet units.',
+      'Installed, calibrated, and commissioned AI Safety Camera systems — including DMS (Driver Monitoring System), ADAS (Advanced Driver Assistance Systems), indoor cabin cameras, and outdoor rugged cameras (Howen MDVR) for fatigue and collision/distraction monitoring.',
+      'Installed and configured vehicle GPS tracking devices, MDVR storage, power systems, and industrial-grade automotive wiring.',
+      'Configured fleet tracking telemetry features: real-time GPS tracking, geofencing, speed alerts, ignition detection, and history playback.',
+      'Executed field testing, commissioning, hardware/software troubleshooting, and collaborated with the IT team for device data validation and user monitoring support.',
     ],
     technologies: [
-      'System Monitoring',
-      'AI Camera Howen (MDVR)',
-      'GPS Telemetry',
-      'Hardware & Software Troubleshooting',
-      'Data Validation',
-      'IT User Support',
+      'GPS Devices & Tracking',
+      'DMS & ADAS Safety Cameras',
+      'Indoor & Outdoor MDVR (Howen)',
+      'Hauling & Mining Units',
+      'Commissioning & Troubleshooting',
+      'Fleet Telemetry',
     ],
   },
   {
@@ -336,7 +434,7 @@ export const ExperienceList = [
     role: 'Laravel Web Developer',
     company: 'Final Course Project — Telkom University',
     type: 'Academic Engineering Project',
-    location: 'Bandung, Indonesia',
+    location: 'Bandung, Jawa Barat, Indonesia',
     description:
       'Engineered a web-based Battery Management System (BMS) Reporting platform to monitor, log, and visualize real-time battery health parameters through an interactive web dashboard.',
     responsibilities: [

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { HiArrowUpRight } from 'react-icons/hi2';
+import { HiArrowUpRight, HiOutlineGlobeAlt } from 'react-icons/hi2';
 import { FaGithub } from 'react-icons/fa6';
 import { PortfolioList } from '../data/DataPortfolio';
 import ProjectVisualPreview from './ProjectVisualPreview';
@@ -16,10 +16,11 @@ function Portfolio() {
             <span>03 / Selected Work</span>
           </div>
           <div className="section-title-group">
-            <h2 className="section-title">Featured web, Shopify &amp; front-end projects.</h2>
+            <h2 className="section-title">Featured brand storefronts &amp; web applications.</h2>
             <p className="section-subtitle">
-              Selected e-commerce storefronts, role-based React.js applications, and real-time
-              monitoring platforms built across agency and engineering projects.
+              Production Shopify e-commerce storefronts contributed to at Boleh Dicoba Digital
+              (Luxcrime, HMNS, Bohopanna, Gently) alongside front-end React.js and telemetry web
+              platforms.
             </p>
           </div>
         </div>
@@ -50,11 +51,7 @@ function Portfolio() {
                         <span />
                       </div>
                       <span className="browser-url mono-label">
-                        {project.visualType === 'shopify-preview'
-                          ? 'shopify-dawn-storefront.myshopify.com'
-                          : project.visualType === 'react-preview'
-                            ? 'srbac-dashboard.app/analytics'
-                            : 'bms-telemetry.app/dashboard'}
+                        {project.domainLabel || `project-${project.id}.app`}
                       </span>
                       <span className="browser-year mono-label">{project.year}</span>
                     </div>
@@ -94,9 +91,22 @@ function Portfolio() {
 
                   <div className="project-actions">
                     <Link to={`/portfolio/${project.id}`} className="btn btn-primary">
-                      <span>Project Details</span>
+                      <span>Case Study</span>
                       <HiArrowUpRight className="btn-icon" size={16} />
                     </Link>
+
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="btn btn-outline"
+                      >
+                        <HiOutlineGlobeAlt size={17} />
+                        <span>Live Storefront</span>
+                        <HiArrowUpRight className="btn-icon" size={15} />
+                      </a>
+                    )}
 
                     {project.repoUrl && (
                       <a
