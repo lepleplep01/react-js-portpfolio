@@ -74,15 +74,38 @@ function Portfolio() {
                 {/* Visual Canvas */}
                 <Link
                   to={`/portfolio/${project.id}`}
-                  className="work-card-visual"
+                  className={`work-card-visual ${project.secondaryImage ? 'is-dual-visual' : ''}`}
                   aria-label={`Open ${project.title} details`}
                 >
-                  <img
-                    src={project.Image}
-                    alt={project.title}
-                    loading="lazy"
-                    className="work-card-img"
-                  />
+                  {project.secondaryImage ? (
+                    <div className="work-dual-media">
+                      <div className="work-dual-pane">
+                        <img
+                          src={project.Image}
+                          alt={`${project.title} — Hauling Unit (HT)`}
+                          loading="lazy"
+                          className="work-card-img is-ht-photo"
+                        />
+                        <span className="dual-unit-tag">HT Hauling Unit</span>
+                      </div>
+                      <div className="work-dual-pane">
+                        <img
+                          src={project.secondaryImage}
+                          alt={`${project.title} — Heavy Dump Unit (HD)`}
+                          loading="lazy"
+                          className="work-card-img is-hd-photo"
+                        />
+                        <span className="dual-unit-tag">HD Mining Unit</span>
+                      </div>
+                    </div>
+                  ) : (
+                    <img
+                      src={project.Image}
+                      alt={project.title}
+                      loading="lazy"
+                      className="work-card-img"
+                    />
+                  )}
 
                   <div className="work-card-overlay">
                     <div className="work-overlay-top">

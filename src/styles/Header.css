@@ -64,9 +64,15 @@
 /* Main Grid */
 .hero-main-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
   gap: clamp(2.5rem, 4.5vw, 4.5rem);
   align-items: center;
+}
+
+.hero-copy-col,
+.hero-visual-col {
+  min-width: 0;
+  width: 100%;
 }
 
 .hero-copy-col {
@@ -76,10 +82,11 @@
 }
 
 .hero-headline {
-  font-size: clamp(2.65rem, 5.6vw, 4.85rem);
-  line-height: 1.03;
+  font-size: clamp(2.15rem, 5.6vw, 4.85rem);
+  line-height: 1.05;
   letter-spacing: -0.04em;
   font-weight: 800;
+  overflow-wrap: break-word;
 }
 
 .headline-mask {
@@ -124,6 +131,8 @@
 
 /* Right Column Interactive Window */
 .craft-window {
+  width: 100%;
+  max-width: 100%;
   background-color: var(--bg-elevated);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
@@ -163,6 +172,13 @@
 .craft-tabs {
   display: inline-flex;
   gap: 0.35rem;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.craft-tabs::-webkit-scrollbar {
+  display: none;
 }
 
 .craft-tab-btn {
@@ -200,6 +216,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin-bottom: 1rem;
 }
 
@@ -222,6 +240,8 @@
   font-size: 0.77rem;
   line-height: 1.75;
   overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
 }
 
 .code-line {
@@ -243,8 +263,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 1rem 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  padding: 1rem 1.15rem;
   border-top: 1px solid var(--border);
   background-color: var(--bg-elevated);
 }
@@ -252,7 +273,8 @@
 .craft-avatar-group {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.75rem;
+  min-width: 0;
 }
 
 .craft-avatar {
@@ -322,27 +344,101 @@
 
 @media (max-width: 1024px) {
   .hero-main-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-headline {
-    max-width: 16ch;
+    max-width: 18ch;
   }
 }
 
 @media (max-width: 720px) {
+  .hero-section {
+    padding-top: 1.5rem;
+    padding-bottom: 3.25rem;
+  }
+
   .hero-eyebrow-row {
     flex-direction: column;
     align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1.75rem;
   }
 
-  .hero-bottom-strip {
-    grid-template-columns: 1fr;
-    gap: 1.15rem;
+  .availability-pill {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.4;
+  }
+
+  .hero-copy-col {
+    gap: 1.35rem;
+  }
+
+  .hero-description {
+    font-size: 0.96rem;
+    line-height: 1.65;
+    max-width: 100%;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+    gap: 0.65rem;
+  }
+
+  .hero-cta-group .btn {
+    flex: 1 1 auto;
+    padding: 0.82rem 1.15rem;
+    font-size: 0.88rem;
   }
 
   .craft-window-bar {
-    flex-direction: column;
-    align-items: flex-start;
+    padding: 0.65rem 0.85rem;
+  }
+
+  .window-dots {
+    display: none;
+  }
+
+  .craft-tabs {
+    width: 100%;
+  }
+
+  .craft-tab-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 0.42rem 0.5rem;
+    font-size: 0.68rem;
+  }
+
+  .craft-code-body {
+    padding: 1rem;
+  }
+
+  .craft-pre {
+    font-size: 0.68rem;
+    line-height: 1.65;
+  }
+
+  .code-line {
+    gap: 0.65rem;
+  }
+
+  .craft-profile-strip {
+    padding: 0.9rem 1rem;
+  }
+
+  .craft-loc {
+    font-size: 0.72rem;
+  }
+
+  .craft-socials a {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hero-bottom-strip {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
   }
 }

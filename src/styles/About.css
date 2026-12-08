@@ -1,8 +1,13 @@
 .about-editorial-grid {
   display: grid;
-  grid-template-columns: 0.85fr 1.25fr;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
   gap: clamp(2.5rem, 5vw, 5rem);
   align-items: start;
+}
+
+.about-portrait-col,
+.about-narrative-col {
+  min-width: 0;
 }
 
 .about-portrait-col {
@@ -229,7 +234,7 @@
 
 @media (max-width: 920px) {
   .about-editorial-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .about-portrait-col {

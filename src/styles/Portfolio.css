@@ -65,6 +65,7 @@
 
 .work-card {
   grid-column: span 6;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   background-color: var(--bg-elevated);
@@ -122,6 +123,51 @@
   object-fit: cover;
   object-position: center;
   transition: transform 0.75s var(--ease-out-expo);
+}
+
+/* Dual Portrait Photo Layout for HD_UNIT & HT_UNIT */
+.work-card-visual.is-dual-visual {
+  aspect-ratio: 16 / 10.5;
+}
+
+.work-dual-media {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.work-dual-pane {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.work-card-img.is-ht-photo {
+  object-position: center 62%;
+}
+
+.work-card-img.is-hd-photo {
+  object-position: center 54%;
+}
+
+.dual-unit-tag {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 0.9rem;
+  z-index: 2;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  padding: 0.24rem 0.55rem;
+  border-radius: var(--radius-xs);
+  background-color: rgba(20, 20, 19, 0.76);
+  backdrop-filter: blur(6px);
+  color: #f8f8f6;
 }
 
 .work-card:hover .work-card-img {
@@ -314,7 +360,7 @@
 
 @media (max-width: 740px) {
   .work-bento-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .work-card,

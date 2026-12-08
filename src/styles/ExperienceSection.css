@@ -11,11 +11,16 @@
 
 .exp-editorial-item {
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 260px minmax(0, 1fr);
   gap: clamp(1.5rem, 4vw, 4rem);
   padding-block: clamp(2.25rem, 4vw, 3.25rem);
   border-bottom: 1px solid var(--border);
   transition: background-color var(--transition-fast);
+}
+
+.exp-meta-col,
+.exp-content-col {
+  min-width: 0;
 }
 
 .exp-meta-col {
@@ -118,7 +123,7 @@
 
 @media (max-width: 860px) {
   .exp-editorial-item {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.15rem;
   }
 

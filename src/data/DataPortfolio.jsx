@@ -10,8 +10,8 @@ import gentlySub from '../assets/project-gently-2.jpg';
 import hmnsHero from '../assets/project-hmns-banner.png';
 import hmnsSub from '../assets/project-hmns-banner2.png';
 import hmnsProduct from '../assets/project-hmns.png';
-import miningHeavy from '../assets/project-mining-heavy.jpg';
-import miningTruck from '../assets/project-transtrack-1.jpg';
+import miningHdUnit from '../assets/HD_UNIT.jpeg';
+import miningHtUnit from '../assets/HT_UNIT.jpeg';
 
 export const ProfileInfo = {
   name: 'Ahmad Fahlepi',
@@ -215,14 +215,15 @@ export const PortfolioList = [
     number: '01',
     filterGroup: 'mining-iot',
     featuredSpan: 'full',
-    visualType: 'image',
+    visualType: 'dual-image',
     domainLabel: 'PT Sapta Indra Sejati (SIS)',
     title: 'Mining Safety Camera (DMS/ADAS) & Fleet GPS',
-    subtitle: 'TransTRACK Field Project — Hauling & Mining Units at PT Sapta Indra Sejati',
+    subtitle: 'TransTRACK Field Project — HD Mining & HT Hauling Units at PT Sapta Indra Sejati',
     category: 'Mining Safety & GPS Telemetry',
     year: '2024 — 2026',
-    Image: miningHeavy,
-    gallery: [miningHeavy, miningTruck],
+    Image: miningHtUnit,
+    secondaryImage: miningHdUnit,
+    gallery: [miningHtUnit, miningHdUnit],
     skill: 'DMS Camera, ADAS Camera, Indoor & Outdoor MDVR, GPS Tracking, Hauling & Mining Units',
     technologies: ['DMS & ADAS AI Camera', 'Indoor & Outdoor MDVR', 'GPS Telemetry', 'Hauling & Mining'],
     summary:

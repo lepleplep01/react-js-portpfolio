@@ -58,34 +58,50 @@ function DetailPortFolio() {
 
           {/* Interactive Screenshot or Architectural Showcase */}
           <div className="detail-hero-showcase">
-            <div className="detail-main-image-wrap">
-              {hasGallery ? (
-                <img
-                  src={gallery[selectedImg] || data.Image}
-                  alt={`${data.title} preview ${selectedImg + 1}`}
-                  className="detail-main-img"
-                />
-              ) : (
-                <div className="detail-arch-wrap">
-                  <ProjectVisualPreview project={data} />
-                </div>
-              )}
-            </div>
-
-            {gallery.length > 1 && (
-              <div className="detail-thumbs" role="tablist" aria-label="Project screenshots">
+            {data.visualType === 'dual-image' ? (
+              <div className="detail-dual-portrait-grid">
                 {gallery.map((imgSrc, idx) => (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => setSelectedImg(idx)}
-                    className={`detail-thumb-btn ${selectedImg === idx ? 'is-active' : ''}`}
-                    aria-label={`Select screenshot ${idx + 1}`}
-                  >
-                    <img src={imgSrc} alt={`Thumbnail ${idx + 1}`} loading="lazy" />
-                  </button>
+                  <div key={idx} className="detail-portrait-card">
+                    <img
+                      src={imgSrc}
+                      alt={`${data.title} unit ${idx + 1}`}
+                      className="detail-portrait-img"
+                    />
+                  </div>
                 ))}
               </div>
+            ) : (
+              <>
+                <div className="detail-main-image-wrap">
+                  {hasGallery ? (
+                    <img
+                      src={gallery[selectedImg] || data.Image}
+                      alt={`${data.title} preview ${selectedImg + 1}`}
+                      className="detail-main-img"
+                    />
+                  ) : (
+                    <div className="detail-arch-wrap">
+                      <ProjectVisualPreview project={data} />
+                    </div>
+                  )}
+                </div>
+
+                {gallery.length > 1 && (
+                  <div className="detail-thumbs" role="tablist" aria-label="Project screenshots">
+                    {gallery.map((imgSrc, idx) => (
+                      <button
+                        key={idx}
+                        type="button"
+                        onClick={() => setSelectedImg(idx)}
+                        className={`detail-thumb-btn ${selectedImg === idx ? 'is-active' : ''}`}
+                        aria-label={`Select screenshot ${idx + 1}`}
+                      >
+                        <img src={imgSrc} alt={`Thumbnail ${idx + 1}`} loading="lazy" />
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </>
             )}
           </div>
 
